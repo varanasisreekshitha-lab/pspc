@@ -1,8 +1,6 @@
 #include <stdio.h>
-
 int main(){
 	int a[10][10], b[10][10], prod[10][10],i,j,R1,C1,C2,R2;
-	
 	printf("Enter size of first matrix : ");
 	scanf("%d %d", &R1, &C1);
 	printf("Enter size of second matrix : ");
@@ -31,9 +29,6 @@ int main(){
 			for(k = 0; k < R2; k++){
 				C[i][j] = C[i][j] + a[i][k] * b[k][j];
 			}
-		}
-	}				
-	
 	printf("Product of the two matrices:\n");
 			printf("%d\t", C[i][j]);
 		}
